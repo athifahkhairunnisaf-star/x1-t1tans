@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>X.1 T1TANS</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/logo.png">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Icons -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div class="loader">
+    <img src="images/logo.png" alt="">
+  </div>
+
+  <!-- PARTICLES -->
+  <div class="particles"></div>
+
+  <!-- MOUSE GLOW -->
+  <div class="mouse-glow"></div>
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <div class="bg-watermark"></div>
+
+    <div class="hero-content glass">
+
+      <img src="images/logo.png" class="hero-logo" alt="logo">
+
+      <h1>X.1 T1TANS</h1>
+
+      <h2 class="typing"></h2>
+
+      <p class="motto">
+        💥 “we rise, we lead, we are T1tans”
+      </p>
+
+      <p class="teacher">
+        👩🏻‍🏫 Dra. Ratna Sari Dewi
+      </p>
+
+      <p class="credits">
+        🏫 a space by @jubel_update
+      </p>
+
+      <a href="#structure" class="btn">
+        Explore Class
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- CLASS STRUCTURE -->
+  <section class="structure" id="structure">
+
+    <h2 class="section-title">Class Structure</h2>
+
+    <div class="structure-grid">
+
+      <div class="card glass floating">
+        <h3>Ketua Kelas</h3>
+        <p>Ahmed Jibril Alfalah</p>
+      </div>
+
+      <div class="card glass floating">
+        <h3>Wakil Ketua</h3>
+        <p>Muzhaffar Tsakib Athallah</p>
+        <p>Kemas Muhammad Fatih</p>
+      </div>
+
+      <div class="card glass floating">
+        <h3>Sekretaris</h3>
+        <p>Fathimah Mujahiddah Hidayatullah</p>
+        <p>Balqis Putri Fatiha</p>
+      </div>
+
+      <div class="card glass floating">
+        <h3>Bendahara</h3>
+        <p>Adriene Leyna</p>
+      </div>
+
+      <div class="card glass floating">
+        <h3>Wali Kelas</h3>
+        <p>Dra. Ratna Sari Dewi</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PROFILE UPLOAD -->
+  <section class="profile-upload">
+
+    <h2 class="section-title">Profile Photo</h2>
+
+    <div class="upload-box glass">
+
+      <img id="profilePreview"
+        src="https://i.pinimg.com/736x/63/52/2d/63522d9e1d4d4dd3ff6e939a66e1d7f4.jpg">
+
+      <input type="file" id="profileInput" hidden>
+
+      <button class="btn"
+        onclick="document.getElementById('profileInput').click()">
+        Upload Photo
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery">
+
+    <h2 class="section-title">Memory Gallery</h2>
+
+    <div class="gallery-upload glass">
+      <input type="file" id="galleryInput" multiple>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid"></div>
+
+  </section>
+
+  <!-- SCHEDULE -->
+  <section class="schedule">
+
+    <h2 class="section-title">Class Schedule</h2>
+
+    <div class="schedule-table glass">
+
+      <table>
+
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>Subject</th>
+            <th>Teacher</th>
+          </tr>
+        </thead>
+
+        <tbody id="scheduleBody"></tbody>
+
+      </table>
+
+    </div>
+
+  </section>
+
+  <!-- MUSIC PLAYER -->
+  <div class="music-player glass">
+
+    <audio id="audio" autoplay loop>
+      <source src="music/song.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="playBtn">
+      <i class="fa-solid fa-play"></i>
+    </button>
+
+    <input type="range" id="progress" value="0">
+
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <img id="lightboxImg">
+  </div>
+
+  <script src="data/data.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
